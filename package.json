@@ -1,24 +1,24 @@
 {
-    "name":  "com.brightlabs.cesario",
-    "displayName":  "Cesario",
-    "version":  "2026.11.29-oss",
-    "unity":  "2022.3",
-    "description":  "Promise-style async for UdonSharp (VRChat). Provides Then/Catch/Chain, combinators, and a pooled PromiseSystem runtime.",
-    "license":  "MIT",
-    "author":  {
-                   "name":  "Bright Labs",
-                   "url":  "https://github.com/brightlabs-vrc"
-               },
-    "vpmDependencies":  {
-                            "com.vrchat.worlds":  "\u003e=3.10.5"
-                        },
-    "keywords":  [
-                     "udon",
-                     "udonsharp",
-                     "vrchat",
-                     "promises",
-                     "async"
-                 ],
-    "url":  "https://github.com/brightlabs-vrc/Cesario.git",
-    "changelogUrl":  "https://github.com/brightlabs-vrc/Cesario/blob/master/CHANGELOG.md"
+  "name": "com.brightlabs.cesario",
+  "displayName": "Cesario",
+  "version": "2026.11.29-oss",
+  "unity": "2022.3",
+  "description": "Promise-style async for UdonSharp (VRChat). Provides Then/Catch/Chain, combinators, and a pooled PromiseSystem runtime.",
+  "license": "MIT",
+  "author": {
+    "name": "Bright Labs",
+    "url": "https://github.com/brightlabs-vrc"
+  },
+  "vpmDependencies": {
+    "com.vrchat.worlds": ">=3.10.5"
+  },
+  "keywords": [
+    "udon",
+    "udonsharp",
+    "vrchat",
+    "promises",
+    "async"
+  ],
+  "url": "https://github.com/brightlabs-vrc/Cesario.git",
+  "changelogUrl": "https://github.com/brightlabs-vrc/Cesario/blob/master/CHANGELOG.md"
 }
