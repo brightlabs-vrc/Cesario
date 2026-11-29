@@ -1,0 +1,12 @@
+# Unity / OS
+.DS_Store
+Thumbs.db
+*.csproj
+*.sln
+*.user
+*.unityproj
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
